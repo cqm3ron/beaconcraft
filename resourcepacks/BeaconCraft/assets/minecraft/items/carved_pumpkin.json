@@ -1,0 +1,25 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "minecraft:custom_name",
+    "cases": [
+      {
+        "when": [
+          "Santa Hat",
+          "SantaHat",
+          "santa hat",
+          "santa_hat"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/red_hat"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:block/carved_pumpkin"
+    }
+  }
+}
